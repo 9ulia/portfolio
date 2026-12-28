@@ -30,7 +30,7 @@ video {
 .largeSection {
   margin: auto;
   text-align: center;
-  width: clamp(700px, 50vw, 1000px); /* minimum 700px, scales with viewport, max 1000px */
+  width: min(100%, clamp(700px, 50vw, 1000px)); /* minimum 700px, scales with viewport, max 1000px */
   height: auto;                       /* adjusts height automatically based on content */
   float: none;
   position: relative;
